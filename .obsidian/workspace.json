@@ -88,9 +88,19 @@
               "icon": "lucide-book-up",
               "title": "Release Notes 1.15.1"
             }
+          },
+          {
+            "id": "a2e74e362893ec33",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -267,7 +277,7 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "f681758df788a4de",
+  "active": "a2e74e362893ec33",
   "lastOpenFiles": [
     "Classes/Semesters/Fall 2027/OBHR 330/OBHR 330.md",
     "Classes/Semesters/Fall 2027/OBHR 330/CH 14 Conflict & Negotiations.md",
