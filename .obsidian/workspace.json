@@ -76,9 +76,21 @@
               "icon": "lucide-file",
               "title": "CH 14 Conflict & Negotiations"
             }
+          },
+          {
+            "id": "f681758df788a4de",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -255,7 +267,7 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "e73b7447d49eeb5b",
+  "active": "f681758df788a4de",
   "lastOpenFiles": [
     "Classes/Semesters/Fall 2027/OBHR 330/OBHR 330.md",
     "Classes/Semesters/Fall 2027/OBHR 330/CH 14 Conflict & Negotiations.md",
